@@ -26,7 +26,9 @@ import logging
 from typing import Any, Mapping, MutableMapping, Optional, Tuple
 
 from lightning_utilities.core.rank_zero import rank_prefixed_message
-from lightning_utilities.core.rank_zero import rank_zero_only as _rank_zero_only  # type: ignore[import-untyped]
+from lightning_utilities.core.rank_zero import (  # type: ignore[import-untyped]
+    rank_zero_only as _rank_zero_only,
+)
 
 
 class RankedLogger(logging.LoggerAdapter):
